@@ -2,7 +2,7 @@
 
 Python for DevOps: scripts, exercises and labs that go with the YouTube course **DevOps Easy with Saif** (Egyptian Arabic, English tech terms).
 
-Course: https://www.youtube.com/@DevOpsEasyWithSaif
+Course: https://www.youtube.com/@warshet_barmaga
 
 ## Status
 
